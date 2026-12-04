@@ -6,14 +6,14 @@ section .text
 global _start
 
 _start:
-    pushfq
-    mov rbp, rsp
-    sub rsp, 32
+    pushfq                                  ; [0x00] Save RFLAGS state
+    mov rbp, rsp                            ; [0x01] Lock stack frame
+    sub rsp, 32                             ; [0x05] Allocate 32B shadow buffer
 
-    lea rsi, [rel .code_start]
-    lea rdi, [rel .code_end]
-    mov r15, 0xCBF29CE484222325
-    mov r14, 0x100000001B3
+    lea rsi, [rel .code_start]              ; [0x09] Base pointer -> .code_start
+    lea rdi, [rel .code_end]                ; [0x10] Bound pointer -> .code_end
+    mov r15, 0xCBF29CE484222325             ; [0x17] FNV-1a 64-bit offset basis
+    mov r14, 0x100000001B3                  ; [0x21] FNV-1a prime multiplier
 
 .hash_loop:
     movzx rax, byte [rsi]
