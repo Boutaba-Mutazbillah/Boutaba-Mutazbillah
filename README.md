@@ -112,10 +112,25 @@ I do not rely on high-level APIs or automated wrappers that analysts can easily 
 ## [0x02] Core Tech Stack
 
 ```assembly
-
 section .data
     languages:  db 'x86_64 Assembly (Zero-API / Raw CPU Primitives)', 0
     os_kernel:  db 'Windows 10 Education & Windows Internals', 0
+    stack_sig:  dq 0x34365F3638782020, 0x4D53414E2F53414D, 0x30315F4E49572020
+
+section .text
+global _verify_stack
+
+_verify_stack:
+    lea r8, [rel languages]
+    lea r9, [rel os_kernel]
+    vmovdqu ymm0, [rel stack_sig]
+    vmovdqu ymm1, [r8]
+    vmovdqu ymm2, [r9]
+    vpxor ymm3, ymm1, ymm2
+    vpxor ymm3, ymm3, ymm0
+    vmovq r15, xmm3
+    vzeroupper
+    ret
 ```
 
 - **Languages:** `x86` / `x86_64` Assembly (NASM / MASM).
