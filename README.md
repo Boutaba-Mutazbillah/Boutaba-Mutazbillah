@@ -10,56 +10,68 @@ _start:
     mov rbp, rsp
     sub rsp, 32
 
-    mov r13, 0x55AA55AA55AA55AA
-    mov r14, 0x1337BEEF1337BEEF
-    mov r15, 0xDEAD10CCDEAD10CC
+    lea rsi, [rel .code_start]
+    lea rdi, [rel .code_end]
+    mov r15, 0xCBF29CE484222325
+    mov r14, 0x100000001B3
 
-    mov rax, 0x2061626174756F42
-    xor rax, r13
-    mov r8, rax
-    vmovq xmm0, r8
+.hash_loop:
+    movzx rax, byte [rsi]
+    xor r15, rax
+    imul r15, r14
+    inc rsi
+    cmp rsi, rdi
+    jne .hash_loop
 
-    mov rbx, 0x62207A617427754D
-    xor rbx, r14
-    mov r9, rbx
-    mov r10, r9
-    vmovq xmm1, r9
-    vpbroadcastq ymm1, xmm1
+    mov r13, r15
+    rol r13, 17
+    xor r15, r13
 
-    mov rcx, 0x00000068616C6C69
-    xor rcx, r15
-    mov r11, rcx
-    mov r12, r11
-    vmovq xmm2, r11
-    vpbroadcastq zmm2, xmm2
-
+.code_start:
     nop
     nop
     xor rdx, rdx
     cpuid
 
-    vmovq rsi, xmm0
-    xor rsi, r13
-    mov [rsp], rsi
+    mov rax, 0x2061626174756F42
+    xor rax, r15
+    vmovq xmm0, rax
 
-    vmovq rdi, xmm1
-    xor rdi, r14
-    mov [rsp + 8], rdi
+    mov rbx, 0x62207A617427754D
+    xor rbx, r15
+    vmovq xmm1, rbx
+    vpbroadcastq ymm1, xmm1
+
+    mov rcx, 0x00000068616C6C69
+    xor rcx, r15
+    vmovq xmm2, rcx
+    vpbroadcastq ymm2, xmm2
+
+    vmovq r11, xmm0
+    xor r11, r15
+    mov [rsp], r11
+
+    vmovq r12, xmm1
+    xor r12, r15
+    mov [rsp + 8], r12
 
     vmovq rax, xmm2
     xor rax, r15
     mov [rsp + 16], rax
 
+    xor rax, 0x00000068616C6C69
     lea rbx, [rel .clean_exit]
+    add rbx, rax
     push rbx
     ret
+.code_end:
 
 .clean_exit:
     add rsp, 32
     popfq
-    vpxord zmm0, zmm0, zmm0
-    vpxord zmm1, zmm1, zmm1
-    vpxord zmm2, zmm2, zmm2
+    vpxor ymm0, ymm0, ymm0
+    vpxor ymm1, ymm1, ymm1
+    vpxor ymm2, ymm2, ymm2
     vzeroupper
     xor rax, rax
     xor rbx, rbx
@@ -75,7 +87,7 @@ _start:
     xor r13, r13
     xor r14, r14
     xor r15, r15
-    ret       
+    ret
 ```
 
 # Hi, I'm Mu'taz billah Boutaba 
