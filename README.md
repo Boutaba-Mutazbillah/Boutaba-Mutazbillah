@@ -3,13 +3,79 @@
 
 ```assembly
 section .text
-    global _start
+global _start
 
 _start:
-    rdtsc                  
-    xor rax, rdx           
-    cpuid                   
-    hlt                     
+    pushfq
+    mov rbp, rsp
+    sub rsp, 32
+
+    mov r13, 0x55AA55AA55AA55AA
+    mov r14, 0x1337BEEF1337BEEF
+    mov r15, 0xDEAD10CCDEAD10CC
+
+    mov rax, 0x2061626174756F42
+    xor rax, r13
+    mov r8, rax
+    vmovq xmm0, r8
+
+    mov rbx, 0x62207A617427754D
+    xor rbx, r14
+    mov r9, rbx
+    mov r10, r9
+    vmovq xmm1, r9
+    vpbroadcastq ymm1, xmm1
+
+    mov rcx, 0x00000068616C6C69
+    xor rcx, r15
+    mov r11, rcx
+    mov r12, r11
+    vmovq xmm2, r11
+    vpbroadcastq zmm2, xmm2
+
+    nop
+    nop
+    xor rdx, rdx
+    cpuid
+
+    vmovq rsi, xmm0
+    xor rsi, r13
+    mov [rsp], rsi
+
+    vmovq rdi, xmm1
+    xor rdi, r14
+    mov [rsp + 8], rdi
+
+    vmovq rax, xmm2
+    xor rax, r15
+    mov [rsp + 16], rax
+
+    lea rbx, [rel .clean_exit]
+    push rbx
+    ret
+
+.clean_exit:
+    add rsp, 32
+    popfq
+    vpxord zmm0, zmm0, zmm0
+    vpxord zmm1, zmm1, zmm1
+    vpxord zmm2, zmm2, zmm2
+    vzeroupper
+    xor rax, rax
+    xor rbx, rbx
+    xor rcx, rcx
+    xor rdx, rdx
+    xor rsi, rsi
+    xor rdi, rdi
+    xor r8, r8
+    xor r9, r9
+    xor r10, r10
+    xor r11, r11
+    xor r12, r12
+    xor r13, r13
+    xor r14, r14
+    xor r15, r15
+    ret       
 ```
 
 # Hi, I'm Mu'taz billah Boutaba 
