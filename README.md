@@ -60,3 +60,9 @@ section .data
 - **LinkedIn:** [Mu'taz billah Boutaba](https://www.linkedin.com/in/mu-taz-billah-boutaba-39ab053a1/)
 
 ---
+## [0x05] RESEARCH & ETHICAL DISCLAIMER 
+All content, low-level analyses, assembly snippets, and defensive tools published on this profile are strictly intended for educational purposes, academic research, and defensive cybersecurity hardening.
+
+* **Zero malicious intent.**
+* **Conducted exclusively within isolated, controlled lab environments.**
+* **Dedicated to understanding system internals and strengthening software resilience.**
