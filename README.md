@@ -14,7 +14,7 @@ _start:
 
 # Hi, I'm Mu'taz billah Boutaba 
 
-I am a Computer Science Student at **Università degli Studi dell'Insubria** (Italy), deeply invested in systems programming and binary security research. My primary daily environment is **Windows 10 Education**, complemented by lightweight **Arch Linux** setups for cross-platform systems exploration, working closely with bare-metal execution and software isolation mechanics.
+I am an **Independent Low-Level Systems & Security Researcher** based in Algeria, deeply invested in systems programming and binary security research. My primary daily environment is **Windows 10 Education**, complemented by lightweight **Arch Linux** setups for cross-platform systems exploration, working closely with bare-metal execution and software isolation mechanics.
 
 - **Focus:** OS Internals (`Ring 3` to `Ring 0`), Reverse Engineering, and Bare-Metal Security.
 - **Approach:** Speaking the CPU's native tongue—building ultra-compact, zero-API Proof-of-Concepts (PoCs) driven by pure math and raw hardware behavior.
