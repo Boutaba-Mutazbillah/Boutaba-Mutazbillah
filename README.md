@@ -160,7 +160,8 @@ All content, low-level analyses, assembly snippets, and defensive tools publishe
 * **Conducted exclusively within isolated, controlled lab environments.**
 * **Dedicated to understanding system internals and strengthening software resilience.**
 
-## [0x06] CRYPTOGRAPHIC IDENTITY 
-* **PGP Key ID:** `E5D946A47D862D93`
-* **PGP Fingerprint:** `8E08 E50C F25C 5130 CB33 5B93 E5D9 46A4 7D86 2D93`
+## [0x06] CRYPTOGRAPHIC IDENTITY
+
+- **PGP Key ID:** `2FA9FBFFF9E3C7C5`
+- **PGP Fingerprint:** `143E 8124 9735 433C 82E4 180B 2FA9 FBFF F9E3 C7C5`
 
