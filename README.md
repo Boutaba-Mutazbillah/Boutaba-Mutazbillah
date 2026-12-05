@@ -149,7 +149,7 @@ _verify_stack:
 
 ## [0x04] Connect 
 
-- **Email:** mutaz.billah.revas [at] gmail.com
+- **Email:** mutazbillah50 [at] gmail.com
 - **LinkedIn:** [Mu'taz billah Boutaba](https://www.linkedin.com/in/mu-taz-billah-boutaba-39ab053a1/)
 
 ---
