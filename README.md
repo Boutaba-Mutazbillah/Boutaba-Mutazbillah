@@ -1,6 +1,4 @@
-# # Mu'taz Billah Boutaba (Mutazbillah Boutaba)
-
-# hi
+# mu'taz billah boutaba
 
 ```assembly
 bits 64
