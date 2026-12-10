@@ -128,7 +128,7 @@ on the network side, i am studying how sockets work and tracking how packets mov
 
 email: mutazbillah50 [at] gmail.com
 
-instagram: [mutaz billah](https://www.instagram.com/boutaba.mutaz.b/)
+instagram: [boutaba.mutaz.b](https://www.instagram.com/boutaba.mutaz.b/)
 
 ---
 
