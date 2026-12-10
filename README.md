@@ -48,7 +48,7 @@ i learn by going directly to how windows actually works from the inside.
 
 whenever i come across a new instruction or technique, i break it down to understand it well, then i write a small and quick assembly program to test it.
 
-i avoid using pre-built functions and heavy apis, and rely directly on cpu instructions, simple math, xmm and ymm registers, and the stack to keep my code light and fast.
+i avoid using pre-built functions and heavy apis, and rely directly on cpu instructions, simple math, xmm registers, and the stack to keep my code light and fast.
 
 after i finish writing my stealth or bypass code, i run it inside debuggers like x64dbg and monitoring tools like process monitor and process explorer. then i watch all its actions, and i also track the registers and see what is happening in memory.
 
