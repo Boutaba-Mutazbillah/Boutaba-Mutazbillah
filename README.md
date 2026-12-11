@@ -135,7 +135,7 @@ alongside that i work on the defensive side by watching the traces these tools l
 
 ## contact
 
-x (twitter): [Boutaba Mu'taz billah](https://x.com/boutaba_mutaz_b)
+x (twitter): [boutaba_mutaz_b](https://x.com/boutaba_mutaz_b)
 
 email: mutazbillah50 [at] gmail.com
 
