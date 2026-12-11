@@ -59,19 +59,6 @@ once i understand how that tool behaves, i build a second tool to detect or bloc
 
 ---
 
-## featured projects
-
- **[oba64 - x64 Opcode Bounds Auditor](https://github.com/Boutaba-Mutazbillah/oba64_x64-Opcode-Bounds-Auditor)**
- 
- **[LDEE - Localized Dynamic Encryption Engine x86 Suite](https://github.com/Boutaba-Mutazbillah/LDEE-Localized-Dynamic-Encryption-Engine-x86-Suite)**
- 
- **[RSPA - Raw Stream Packet Analyzer](https://github.com/Boutaba-Mutazbillah/RSPA-Raw-Stream-Packet-Analyzer)**
- 
- **[Anti-Tamper Shadow Check](https://github.com/Boutaba-Mutazbillah/anti-tamper-shadow-check)**
- 
- **[rdtsc-test](https://github.com/Boutaba-Mutazbillah/rdtsc-test)**
-
----
 ```assembly
 bits 64
 default rel
