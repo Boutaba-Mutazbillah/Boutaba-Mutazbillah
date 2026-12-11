@@ -44,17 +44,18 @@ hi, i'm mutaz billah boutaba from algeria. i spend my time learning low level pr
 
 ## my method
 
-i learn by going directly to how windows actually works from the inside.
+i learn by going directly to how windows actually works from the inside, from user mode all the way down to ring 0.
 
-whenever i come across a new instruction or technique, i break it down to understand it well, then i write a small and quick assembly program to test it.
+whenever i come across a new low-level concept or kernel behavior i break it down to understand it well, then i write a small and lightweight assembly tool to test it and interact directly with the system.
 
-i avoid using pre-built functions and heavy apis, and rely directly on cpu instructions, simple math, xmm registers, and the stack to keep my code light and fast.
+i avoid heavy apis and pre built libraries and rely directly on cpu instructions registers, and the stack to keep my code clean and fast.
 
-after i finish writing my stealth or bypass code, i run it inside debuggers like x64dbg and monitoring tools like process monitor and process explorer. then i watch all its actions, and i also track the registers and see what is happening in memory.
+after i build a small stealth or experimental tool, i run it inside debuggers like x64dbg or windbg and watch all its actions using system monitors. i track the registers, memory, and kernel behavior to see what traces it leaves behind.
 
 during every test, i keep a paper notebook next to me to write down register states, sketch out the stack, and take notes alongside my digital logs.
 
-once i understand how a technique works and behaves, i build a way to detect or block it, and then i keep testing and improving both sides.
+once i understand how that tool behaves, i build a second tool to detect or block it, and i keep pushing both sides in a constant loop to master how things really work.
+
 
 ---
 
@@ -68,7 +69,7 @@ once i understand how a technique works and behaves, i build a way to detect or 
  
  **[Anti-Tamper Shadow Check](https://github.com/Boutaba-Mutazbillah/anti-tamper-shadow-check)**
  
- **[RDTSC Test](https://github.com/Boutaba-Mutazbillah/rdtsc-test)**
+ **[rdtsc-test](https://github.com/Boutaba-Mutazbillah/rdtsc-test)**
 
 ---
 ```assembly
@@ -106,21 +107,37 @@ boutaba:
 
 ## my tools
 
-when i write and test code, i mostly use x86 and x86_64 assembly. i sometimes use the masm32 editor just to write nasm code, then i copy it over to notepad++, where i assemble and link everything directly without using any other place. i also use cpu stress to see how my code handles heavy processor load.
+when i write and test code i mostly use x86 and x86_64 assembly.
 
-for debugging and tracing, i use x96dbg (x64dbg and x32dbg) and ollydbg for user mode analysis, register tracing, and binary patching, and windbg when i need to look deep into the system and kernel. i also use gobug and simpleprogramdebugger for quick flow tracking and crash checks, plus debugview to watch live debug output.
+i sometimes use the masm32 editor just to write nasm code then i copy it over to notepad++ where i assemble and link everything directly without using any other place.
 
-when i want to see what is happening inside memory, the registry, or the network, i use vmmap and handlecountersview to check memory layouts and open handles. i use process explorer, process monitor, autoruns, and regscanner to watch live processes, threads, file and registry activity, startup entries, and deep registry values, along with tcpview and wireshark to watch active connections and packets. i run everything on windows 10 education, and i keep pen and paper next to me to draw the registers and the stack.
+i also use cpu stress to see how my code handles heavy processor load.
+
+for debugging and tracing i use x96dbg ( x64dbg and x32dbg ) and ollydbg for user mode analysis register tracing and binary patching and windbg when i need to look deep into the system and kernel.
+
+i also use gobug and simpleprogramdebugger for quick flow tracking and crash checks plus debugview to watch live debug output.
+
+when i want to see what is happening inside memory, the registry, or the network, i use vmmap and handlecountersview to check memory layouts and open handles.
+
+i use process explorer
+
+process monitor
+
+autoruns
+
+and regscanner to watch live processes, threads file and registry activity, startup entries and deep registry values along with tcpview and wireshark to watch active connections and packets.
+
+i run everything on windows 10 education, and i keep pen and paper next to me to draw the registers and the stack.
 
 ---
 
 ## what i am researching
 
-right now, i am focusing on hardware level defense. i use direct cpu instructions, timing checks, and cache behavior to spot debuggers, sandboxes, and anyone trying to mess with how my code runs.
+right now i spend my time working across all levels of user mode ( ring 3) while diving deep into the windows kernel ( ring 0) on a daily basis.
 
-i also spend time working on memory and execution integrity. i write math based anti tamper checks and stack protections, and i look for strange behavior across both user and kernel space.
+i focus on building lightweight precise assembly tools that interact directly with system internals studying how stealth execution flow and memory behave across both spaces.
 
-on the network side, i am studying how sockets work and tracking how packets move and route live on the system.
+alongside that i work on the defensive side by watching the traces these tools leave behind and building small detection mechanisms to spot and counter low level anomalies from the inside.
 
 ---
 
@@ -134,7 +151,9 @@ instagram: [boutaba.mutaz.b](https://www.instagram.com/boutaba.mutaz.b/)
 
 ## disclaimer
 
-everything i share here is just for learning, research, and defensive security. i run all my tests locally inside my own isolated lab.
+everything i share here is just for learning research and defensive security.
+
+i run all my tests locally inside my own isolated lab.
 
 ## pgp key
 
