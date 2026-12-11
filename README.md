@@ -119,8 +119,6 @@ i also use gobug and simpleprogramdebugger for quick flow tracking and crash che
 
 when i want to see what is happening inside memory, the registry, or the network, i use vmmap and handlecountersview to check memory layouts and open handles. i use process explorer, process monitor, autoruns, and regscanner to watch live processes, threads, file and registry activity, startup entries, and deep registry values, along with tcpview and wireshark to watch active connections and packets.
 
-and regscanner to watch live processes, threads file and registry activity, startup entries and deep registry values along with tcpview and wireshark to watch active connections and packets.
-
 i run everything on windows 10 education, and i keep pen and paper next to me to draw the registers and the stack.
 
 ---
