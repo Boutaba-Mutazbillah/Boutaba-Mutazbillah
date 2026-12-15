@@ -28,16 +28,15 @@ start:
     xor eax, eax
     ret
 ```
-
 # mu'taz billah boutaba
 
 hi, i'm mutaz billah boutaba from algeria. i spend my time learning low level programming, reverse engineering, and understanding the internal details of the windows system from level three to level zero.
 
-$$\int_{\text{Ring } 3}^{\text{Ring } 0} \Psi(x) \, dx = \Omega$$
+
+$$\Large \int_{\text{Ring } 3}^{\text{Ring } 0} \Psi(x) \, dx = \Omega$$
 
 
 ---
-
 ```assembly
 bits 64
 default rel
@@ -77,7 +76,6 @@ boutaba:
     xor r15, r15
     ret
 ```
-
 I use x96dbg versions x64dbg and x32dbg and OllyDbg for user mode analysis and in kernel mode I use WinDbg
 And for static analysis I use PE Viewer
 
@@ -90,7 +88,6 @@ I focus on building precise and lightweight tools in Assembly language that inte
 And also I work on the defensive side only meaning no interception or injection or anything offensive only defense and exploration and design and building small precise tools for protection by monitoring the traces that these tools leave and going deep into the kernel itself and visual observation and also mathematical and physics thinking to merge an idea with a mathematical law so that it works by a mathematical law and building small detection mechanisms to spot and counter low level anomalies from inside the kernel only
 
 ---
-
 ## contact
 
 x (twitter) [boutaba_mutaz](https://x.com/butaba_mutaz)
@@ -100,7 +97,6 @@ email: mutazbillah50 [at] gmail.com
 instagram [boutaba.mutaz.b](https://www.instagram.com/boutaba.mutaz.b/)
 
 ---
-
 ## disclaimer
 
 everything i share here is just for learning research and defensive security
