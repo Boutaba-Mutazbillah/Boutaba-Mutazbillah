@@ -82,7 +82,7 @@ I work on Windows 10 Education system and I use ZoomIt program because it is a p
 
 I focus on building precise and lightweight tools in Assembly language that interact directly with the internal parts of the system to study how hidden execution paths Stealth execution flow and memory behave
 
-And also I work on the defensive side only meaning no interception or injection or anything offensive only defense and exploration and design and building small precise tools for protection by monitoring the traces that these tools leave and going deep into the kernel itself and visual observation and also mathematical and physics thinking to merge an idea with a mathematical law so that it works by a mathematical law and building small detection mechanisms to spot and counter low level anomalies from inside the kernel only
+and also I work on the defensive side only meaning no interception or injection or anything offensive only defense and exploration and design and building small precise tools for protection by monitoring the traces that these tools leave and going deep into the kernel itself and visual observation and also mathematical and physics thinking to merge an idea with a mathematical law so that it works by a mathematical law and building small detection mechanisms to spot and counter low level anomalies from inside the kernel only
 
 ---
 ## contact
@@ -96,11 +96,11 @@ email: mutazbillah50 [at] gmail.com
 instagram [boutaba.mutaz.b](https://www.instagram.com/boutaba.mutaz.b/)
 
 ---
+
 ## disclaimer
 
-everything i share here is just for learning research and defensive security
+just sharing what i learn here everything is for educational purposes and defensive security research, and all tests are done locally on my own machine.
 
-i run all my tests locally inside my own isolated lab.
 
 ## pgp key
 
