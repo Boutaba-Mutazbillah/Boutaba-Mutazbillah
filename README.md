@@ -1,7 +1,3 @@
-### Knowledge Accumulation Model ($\Omega$)
-
-$$\Omega = \lim_{t \to \infty} \int_{0}^{t} \left( \frac{K(\tau) \cdot I_0}{1 + D(\tau)} \right) e^{\lambda \tau} \, d\tau = +\infty$$
-
 
 ```assembly
 bits 64
@@ -36,11 +32,8 @@ start:
 
 hi, i'm mutaz billah boutaba from algeria. i spend my time learning low level programming, reverse engineering, and understanding the internal details of the windows system from level three to level zero.
 
-
-$$\Large \int_{\text{Ring } 3}^{\text{Ring } 0} \Psi(x) \, dx = \Omega$$
-
-
 ---
+
 ```assembly
 bits 64
 default rel
