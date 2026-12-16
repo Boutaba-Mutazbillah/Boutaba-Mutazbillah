@@ -1,3 +1,16 @@
+### The Equation of Perpetual Learning ($\Omega$)
+
+$$\Omega = \lim_{t \to \infty} \int_{0}^{t} \left( \frac{K(\tau) \cdot I_0}{1 + D(\tau)} \right) e^{\lambda \tau} \, d\tau$$
+
+**Where:**
+* $I_0 = 1$ : Pure Intention (Sincerity & seeking knowledge for its own sake)
+* $K(\tau) = k > 0$ : Continuous daily learning (from book to book, from university to university)
+* $D(\tau) = 0$ : Zero Distractions (No companies, no partnerships, no wasted time)
+* $e^{\lambda \tau}$ : Exponential compounding of knowledge over time
+
+**Substituting the conditions ($D = 0, I_0 = 1, K = k$):**
+
+$$\Omega = \lim_{t \to \infty} \int_{0}^{t} k \cdot e^{\lambda \tau} \, d\tau = \lim_{t \to \infty} \left[ \frac{k}{\lambda} \left( e^{\lambda t} - 1 \right) \right] = +\infty$$
 
 ```assembly
 bits 64
