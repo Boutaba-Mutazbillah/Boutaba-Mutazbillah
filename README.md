@@ -10,7 +10,7 @@ i work only on the defensive side just there is no interception no injection not
 
 web: [boutaba-mutazbillah.github.io](https://boutaba-mutazbillah.github.io)
 
-x (twitter) [boutaba_mutaz](https://x.com/butaba_mutaz)
+x (twitter) [butaba_mutaz](https://x.com/butaba_mutaz)
 
 email: mutazbillah50 [at] gmail.com
 
