@@ -1,6 +1,6 @@
 # Mu'tàz billàh Butàba
 
-hi, i'm mutaz billah boutaba from algeria. i spend my time learning low level programming reverse engineering and understanding the internal details of the windows system from  ring 3 to ring 0
+hi, i'm Butàba Mu'tàz billàh from algeria. i spend my time learning low level programming reverse engineering and understanding the internal details of the windows system from  ring 3 to ring 0
 
 i work only on the defensive side just there is no interception no injection nothing offensive thing my focus is only on defense exploration and designing small protection tools i use assembly language only.
 
@@ -14,7 +14,7 @@ x (twitter) [butaba_mutaz](https://x.com/butaba_mutaz)
 
 email: mutazbillah50 [at] gmail.com
 
-instagram [boutaba.mutaz.b](https://www.instagram.com/boutaba.mutaz.b/)
+instagram [butaba_mutaz](https://www.instagram.com/butaba_mutaz/)
 
 ---
 
