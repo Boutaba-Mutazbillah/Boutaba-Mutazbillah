@@ -1,8 +1,7 @@
 # Mu'tàz billàh Butàba
 
-hi, i'm Butàba Mu'tàz billàh from algeria. i spend my time learning low level programming reverse engineering and understanding the internal details of the windows system from  ring 3 to ring 0
-
-i work only on the defensive side just there is no interception no injection nothing offensive thing my focus is only on defense exploration and designing small protection tools i use assembly language only.
+independent systems researcher from algeria focused on pure x86-64 assembly (nasm), reverse engineering, and passive windows internals inspection from ring 3 to ring 0.
+my work centers on low level structural analysis, hardware telemetry, and zero dependency binary utilities for defensive exploration.
 
 ---
 
