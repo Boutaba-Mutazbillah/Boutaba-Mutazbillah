@@ -1,7 +1,8 @@
 # Mu'tàz billàh Butàba
 
-independent systems researcher from algeria focused on pure x86-64 assembly (nasm), reverse engineering, and passive windows internals inspection from ring 3 to ring 0.
-my work centers on low level structural analysis, hardware telemetry, and zero dependency binary utilities for defensive exploration.
+Curious about what happens inside computers. When I find something I don't understand, I take it apart and write it down.
+I explore x86-64 assembly (NASM), Windows internals, and how hardware talks to the operating system. I like using lightweight, native tools like PowerShell to inspect system behavior directly.
+These are my learning notes, not original research. Many things here are already known. I just wanted to understand them myself.
 
 ---
 
